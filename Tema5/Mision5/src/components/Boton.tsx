@@ -5,6 +5,8 @@ const variantes = {
     'bg-hoja text-white hover:bg-bosque dark:bg-menta dark:text-noche dark:hover:bg-crema',
   secundario:
     'border-2 border-hoja text-hoja hover:bg-hoja hover:text-white dark:border-menta dark:text-menta dark:hover:bg-menta dark:hover:text-noche',
+  // Para fondos de color (la llamada final sobre menta), igual en los dos temas
+  oscuro: 'bg-bosque text-crema hover:bg-noche',
 }
 
 type Props = {

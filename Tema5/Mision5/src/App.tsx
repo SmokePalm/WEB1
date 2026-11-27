@@ -1,7 +1,13 @@
+import Cabecera from './components/Cabecera.tsx'
+import Hero from './components/Hero.tsx'
+
 export default function App() {
   return (
-    <main className="grid min-h-screen place-items-center p-6">
-      <h1 className="text-3xl font-bold">CashMates</h1>
-    </main>
+    <>
+      <Cabecera />
+      <main>
+        <Hero />
+      </main>
+    </>
   )
 }

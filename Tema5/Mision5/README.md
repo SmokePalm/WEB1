@@ -124,15 +124,13 @@ Etiquetas semánticas (`header`, `nav`, `main`, `section` con su `h2`, `footer`,
 
 > «Hay que hacer ahora esta práctica con todo lo que te pido siempre, fíjate en cómo hiciste las demás y cómo me gusta, solo cosas que se han hecho en clase, que las pueda explicar yo y con commits a mi nombre ya sabes» (con el enunciado y la rúbrica de la misión).
 
-> «vale he entrado en github desktop y me pone que haga pull de 9 cosas lo hago??»
+Después de tenerla funcionando, la usé para preparar la defensa y revisar el resultado:
 
-> «me salen cosas en rojo de app.tsx»
+> «Explícame el comportamiento de la página haciendo especial hincapié en las cosas importantes para saber desarrollarlo bien en la defensa.»
 
-Me salían errores en rojo en `App.tsx` porque no había hecho `npm install` después del pull, así que VS Code no encontraba React. Se arregló instalando las dependencias.
+> «¿Qué nota me pondrías a la web teniendo de referencia la rúbrica del profesor?»
 
-> «como veo la pagina»
-
-Con `npm run dev` y abriendo `http://localhost:5173`. Para verla como en el móvil usé las herramientas del navegador (F12 y Ctrl+Shift+M).
+> «¿Qué podría corregir para mejorar la página?»
 
 **Cómo lo comprobé:**
 

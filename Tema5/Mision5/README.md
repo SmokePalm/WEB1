@@ -120,16 +120,26 @@ Etiquetas semánticas (`header`, `nav`, `main`, `section` con su `h2`, `footer`,
 - Usar solo lo que hemos dado en clase (CSS-first, `@theme`, `dark:` con `@custom-variant`, breakpoints por defecto) y nada de librerías extra como `clsx` o `tailwind-merge`, porque aquí no hacían falta.
 - Mantener la misma estructura que en las otras misiones (`Tema5/Mision5`, React + TypeScript y varios commits pequeños).
 
-**Prompt real:**
+**Prompts reales** (copiados tal cual):
 
 > «Hay que hacer ahora esta práctica con todo lo que te pido siempre, fíjate en cómo hiciste las demás y cómo me gusta, solo cosas que se han hecho en clase, que las pueda explicar yo y con commits a mi nombre ya sabes» (con el enunciado y la rúbrica de la misión).
+
+> «vale he entrado en github desktop y me pone que haga pull de 9 cosas lo hago??»
+
+> «me salen cosas en rojo de app.tsx»
+
+Me salían errores en rojo en `App.tsx` porque no había hecho `npm install` después del pull, así que VS Code no encontraba React. Se arregló instalando las dependencias.
+
+> «como veo la pagina»
+
+Con `npm run dev` y abriendo `http://localhost:5173`. Para verla como en el móvil usé las herramientas del navegador (F12 y Ctrl+Shift+M).
 
 **Cómo lo comprobé:**
 
 - `npm run lint` y `npm run build` terminan sin errores.
 - Capturas de la página a 390, 820 y 1440 px, en claro y en oscuro, comprobando que no hay scroll horizontal ni errores en la consola.
 - El menú móvil se abre y se cierra, el botón de tema cambia y se recuerda al recargar, las preguntas se despliegan y el foco se ve al navegar con el teclado.
-- Revisé cada componente para poder explicarlo en la defensa.
+- La arranqué en mi ordenador con `npm run dev`, la miré en móvil y en escritorio y revisé cada componente para poder explicarlo en la defensa.
 
 ## Autopsia
 

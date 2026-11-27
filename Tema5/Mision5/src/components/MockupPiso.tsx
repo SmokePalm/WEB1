@@ -15,7 +15,7 @@ export default function MockupPiso() {
       <div className="relative rotate-2 rounded-3xl bg-white p-6 shadow-xl transition hover:rotate-0 dark:bg-musgo">
         <div className="flex items-center justify-between">
           <p className="font-bold text-bosque dark:text-crema">🏠 Piso Embajadores</p>
-          <span className="rounded-full bg-menta/30 px-3 py-1 text-xs font-bold text-bosque dark:text-menta">
+          <span className="rounded-full bg-menta/30 px-3 py-1 text-xs font-bold text-bosque dark:bg-noche dark:text-menta">
             4 personas
           </span>
         </div>

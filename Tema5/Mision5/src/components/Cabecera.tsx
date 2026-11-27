@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Boton from './Boton.tsx'
+import BotonTema from './BotonTema.tsx'
 
 const enlaces = [
   { href: '#funciones', texto: 'Funciones' },
@@ -35,12 +36,13 @@ export default function Cabecera() {
           <div className="hidden sm:block">
             <Boton href="#empezar">Probar gratis</Boton>
           </div>
+          <BotonTema />
           <button
             type="button"
             onClick={() => setMenuAbierto(!menuAbierto)}
             aria-expanded={menuAbierto}
             aria-controls="menu-movil"
-            className="grid size-11 place-items-center rounded-full text-2xl hover:bg-arena md:hidden dark:hover:bg-musgo"
+            className="grid size-11 place-items-center rounded-full text-2xl hover:bg-arena focus-visible:ring-4 focus-visible:ring-miel focus-visible:outline-hidden md:hidden dark:hover:bg-musgo"
           >
             <span aria-hidden="true">{menuAbierto ? '✕' : '☰'}</span>
             <span className="sr-only">Menú</span>

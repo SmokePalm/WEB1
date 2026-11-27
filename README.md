@@ -426,3 +426,17 @@ npm run dev      # app + API en http://localhost:5173
 npm test         # pruebas de los esquemas y del bonus
 ```
 
+
+---
+
+# 🤝 CashMates · Landing page
+
+Para la Misión 5 (Tailwind CSS) hice la landing de **CashMates**, nuestro proyecto de Proyectos III para repartir los gastos del piso. Está hecha con **Tailwind CSS v4** en modo CSS-first (`@import` + `@theme`, sin `tailwind.config.js`), es mobile-first de móvil a escritorio, tiene modo oscuro con tokens propios y el bonus de la animación de entrada registrada en `@theme`.
+
+El proyecto y su README completo (cómo funciona, **Uso de IA** y **Autopsia**) están en [`Tema5/Mision5/`](Tema5/Mision5/README.md).
+
+```bash
+cd Tema5/Mision5
+npm install
+npm run dev      # http://localhost:5173
+```

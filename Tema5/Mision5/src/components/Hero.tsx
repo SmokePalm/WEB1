@@ -5,8 +5,9 @@ const ventajas = ['Gratis', 'Sin conectar tu banco', 'Pagáis por Bizum']
 
 export default function Hero() {
   return (
-    <section id="inicio" className="mx-auto grid max-w-6xl items-center gap-16 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:py-24">
-      <div className="text-center lg:text-left">
+    <section id="inicio" className="mx-auto grid overflow-hidden max-w-6xl items-center gap-16 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:py-24">
+      {/* motion-safe: solo se anima si el usuario no pidió reducir el movimiento */}
+      <div className="text-center motion-safe:animate-aparecer lg:text-left">
         <p className="inline-block rounded-full bg-menta/30 px-4 py-1 text-sm font-bold text-bosque dark:text-menta">
           Para pisos compartidos y grupos de amigos
         </p>
@@ -35,7 +36,9 @@ export default function Hero() {
         </ul>
       </div>
 
-      <MockupPiso />
+      <div className="motion-safe:animate-aparecer-tarde">
+        <MockupPiso />
+      </div>
     </section>
   )
 }

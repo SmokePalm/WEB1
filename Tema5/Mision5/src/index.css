@@ -23,4 +23,19 @@
   --color-noche: #0f1f19; /* fondo de la página */
   --color-musgo: #183229; /* tarjetas */
   --color-niebla: #a9bdb3; /* texto secundario (7:1 sobre musgo) */
+
+  /* ★ Bonus: animación de entrada registrada como utilidad (animate-aparecer) */
+  --animate-aparecer: aparecer 0.7s ease-out both;
+  --animate-aparecer-tarde: aparecer 0.7s 0.25s ease-out both; /* igual, con retraso */
+
+  @keyframes aparecer {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }

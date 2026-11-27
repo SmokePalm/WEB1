@@ -1,1 +1,26 @@
 @import "tailwindcss";
+
+/* Modo oscuro manual: dark: se activa cuando <html> tiene la clase .dark */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Sistema de diseño de CashMates: cada variable genera sus utilidades */
+@theme {
+  --font-display: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+
+  /* Modo claro */
+  --color-crema: #f4f1ea; /* fondo de la página */
+  --color-arena: #e6e0d2; /* bordes y fondos suaves */
+  --color-tinta: #1f2a24; /* texto normal */
+  --color-salvia: #5b6b63; /* texto secundario (4,9:1 sobre crema) */
+  --color-bosque: #1b4332; /* titulares y bloques oscuros */
+  --color-hoja: #1d7a54; /* color principal: botones y enlaces (4,7:1 sobre crema) */
+
+  /* Acentos (solo fondos y decoración, no texto sobre claro) */
+  --color-menta: #6ed3a2;
+  --color-miel: #f2a83b;
+
+  /* Modo oscuro */
+  --color-noche: #0f1f19; /* fondo de la página */
+  --color-musgo: #183229; /* tarjetas */
+  --color-niebla: #a9bdb3; /* texto secundario (7:1 sobre musgo) */
+}

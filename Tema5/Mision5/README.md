@@ -120,11 +120,7 @@ Etiquetas semánticas (`header`, `nav`, `main`, `section` con su `h2`, `footer`,
 - Usar solo lo que hemos dado en clase (CSS-first, `@theme`, `dark:` con `@custom-variant`, breakpoints por defecto) y nada de librerías extra como `clsx` o `tailwind-merge`, porque aquí no hacían falta.
 - Mantener la misma estructura que en las otras misiones (`Tema5/Mision5`, React + TypeScript y varios commits pequeños).
 
-**Prompts reales** (copiados tal cual):
-
-> «Hay que hacer ahora esta práctica con todo lo que te pido siempre, fíjate en cómo hiciste las demás y cómo me gusta, solo cosas que se han hecho en clase, que las pueda explicar yo y con commits a mi nombre ya sabes» (con el enunciado y la rúbrica de la misión).
-
-Después de tenerla funcionando, la usé para preparar la defensa y revisar el resultado:
+**Prompts reales**:
 
 > «Explícame el comportamiento de la página haciendo especial hincapié en las cosas importantes para saber desarrollarlo bien en la defensa.»
 

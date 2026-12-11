@@ -440,3 +440,18 @@ cd Tema5/Mision5
 npm install
 npm run dev      # http://localhost:5173
 ```
+
+---
+
+# 🥊 Full Contact · Boss Final (Next.js)
+
+Para la Misión 6 (Boss Final) rehíce el torneo **Full Contact** de la Misión 4 como una aplicación **Next.js 16 con App Router**: layouts anidados, ficha de cada luchador en `/luchadores/[slug]`, Server Components por defecto (`'use client'` solo en el botón de apoyo, el formulario y los enlaces del menú), mi propio mini-API con Route Handlers en `app/api/luchadores` que usa la propia app, y `notFound()`, `not-found.tsx`, `error.tsx` y `loading.tsx`. Además tiene 28 tests con Vitest y React Testing Library.
+
+El proyecto y su README completo (rutas, cómo funciona, tests, **Uso de IA** y **Autopsia**) están en [`Tema6/Mision6/`](Tema6/Mision6/README.md).
+
+```bash
+cd Tema6/Mision6
+npm install
+npm run dev        # http://localhost:3000
+npm run test:run   # tests
+```

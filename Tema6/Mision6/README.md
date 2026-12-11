@@ -6,7 +6,7 @@ Para el Boss Final retomé el torneo de la Misión 4, pero ahora como una aplica
 
 Stack: Next.js 16.5 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS v4 y Zod. Tests con Vitest y React Testing Library.
 
-**Producción (Vercel):** _pendiente de añadir la URL_
+**Producción (Vercel):** https://web-1-phi-neon.vercel.app
 
 ## Cómo ejecutarlo
 

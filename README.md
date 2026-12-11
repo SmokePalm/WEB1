@@ -449,6 +449,8 @@ Para la Misión 6 (Boss Final) rehíce el torneo **Full Contact** de la Misión 
 
 El proyecto y su README completo (rutas, cómo funciona, tests, **Uso de IA** y **Autopsia**) están en [`Tema6/Mision6/`](Tema6/Mision6/README.md).
 
+Desplegado en Vercel: https://web-1-phi-neon.vercel.app
+
 ```bash
 cd Tema6/Mision6
 npm install

@@ -41,6 +41,9 @@ export default function FormularioInscripcion() {
 
       if (respuesta.status === 201) {
         router.push(`/luchadores/${cuerpo.slug}`);
+        // Sin refresh, el layout de /luchadores que ya estaba en la caché del navegador
+        // no mostraba al nuevo luchador en la lista lateral.
+        router.refresh();
         return;
       }
       if (cuerpo.errores) {

@@ -14,7 +14,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="flex min-h-screen flex-col">
         <header className="border-b border-cuerda bg-lona">
           <nav className="mx-auto flex max-w-5xl flex-wrap items-center gap-2 px-4 py-3">
-            <Link href="/" className="mr-auto font-titulo text-2xl tracking-wide text-papel">
+            <Link href="/" className="w-full font-titulo text-2xl tracking-wide text-papel sm:mr-auto sm:w-auto">
               🥊 FULL <span className="text-sangre">CONTACT</span>
             </Link>
             <EnlaceActivo href="/" exacto>Inicio</EnlaceActivo>

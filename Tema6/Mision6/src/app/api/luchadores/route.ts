@@ -8,7 +8,7 @@ export async function GET(request: Request) {
   if (categoria && !esCategoria(categoria)) {
     return NextResponse.json({ error: `La categoría "${categoria}" no existe.` }, { status: 400 });
   }
-  const luchadores = await listarLuchadores(categoria ?? undefined);
+  const luchadores = await listarLuchadores(categoria && esCategoria(categoria) ? categoria : undefined);
   return NextResponse.json({ luchadores });
 }
 

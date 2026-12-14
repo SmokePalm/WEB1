@@ -455,5 +455,5 @@ Desplegado en Vercel: https://web-1-phi-neon.vercel.app
 cd Tema6/Mision6
 npm install
 npm run dev        # http://localhost:3000
-npm run test:run   # tests
+npm test   # tests
 ```

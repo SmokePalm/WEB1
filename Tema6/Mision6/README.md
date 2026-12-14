@@ -16,7 +16,7 @@ Necesitas Node.js 20 o superior.
 cd Tema6/Mision6
 npm install
 npm run dev        # http://localhost:3000
-npm run test:run   # 28 tests con Vitest
+npm test   # 28 tests con Vitest
 npm run lint
 npm run build      # build de producción (y npm start para arrancarlo)
 ```
@@ -124,7 +124,7 @@ Los datos se guardan en `globalThis` y no en una constante del módulo, porque l
 
 ## ★ Tests (puntos extra U7)
 
-28 tests con Vitest y React Testing Library (`npm run test:run`):
+28 tests con Vitest y React Testing Library (`npm test`):
 
 - **`lib/reglas.test.ts`**: casos límite. `crearSlug` con tildes, eñes, espacios dobles y un nombre hecho solo de símbolos; `categoriaParaPeso` justo en 60 kg (frontera entre pluma y ligero), 44,9 y 151 kg; `porcentajeVictorias` con 0 combates (no divide entre 0); el esquema rechaza 95 kg en ligero y un peso vacío.
 - **`api/luchadores/route.test.ts`**: llamo a las funciones `GET` y `POST` con un `Request` de verdad y miro el estado y el JSON: 200, 400, 201, 409 (también si cambian tildes y mayúsculas), 422 y 404. Antes de cada test reinicio los datos.
